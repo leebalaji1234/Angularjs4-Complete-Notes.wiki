@@ -9,5 +9,6 @@
 1. Solution : Goto angular.json add under assets array "assets": [
               "src/favicon.ico",
               "src/assets",
-              "data"
+              "**src/data**"
             ],
+
