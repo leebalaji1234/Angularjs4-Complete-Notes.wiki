@@ -4,6 +4,7 @@
 *create new project- ng version && ng new project name
 * ng g component name
 * ng g service servicename
+* npm run build - build a  project
 # **_Errors_**
 * After a service on the app url 404 error
 1. Solution : Goto angular.json add under assets array "assets": [
