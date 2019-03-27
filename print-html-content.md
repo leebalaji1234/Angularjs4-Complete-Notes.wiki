@@ -1,0 +1,2 @@
+<div [innerHTML]="comment">
+</div>
